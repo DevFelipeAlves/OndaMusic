@@ -77,16 +77,16 @@
   <div class="wrap">
     <header class="page">
       <h1>Política de Privacidade — Onda Music</h1>
-      <p class="sub">Como o aplicativo trata (e, principalmente, <em>não</em> trata) as suas informações.</p>
-      <span class="updated">Última atualização: 26 de junho de 2026</span>
+      <p class="sub">Quais informações o aplicativo usa, para quê, e o que ele não faz com elas.</p>
+      <span class="updated">Última atualização: 23 de dezembro de 2026</span>
     </header>
 
     <main>
       <p>
         Esta Política de Privacidade descreve como o aplicativo <strong>Onda Music</strong> ("aplicativo",
         "nós") lida com informações ao ser utilizado. Nosso princípio é simples: <strong>coletar o mínimo
-        possível</strong>. O Onda Music foi desenhado para funcionar localmente no seu dispositivo, sem
-        cadastro e sem coleta de dados pessoais. Ao usar o aplicativo, você concorda com os termos descritos abaixo.
+        possível</strong>. O Onda Music funciona sem cadastro. Entrar com a conta Google é
+        opcional, e o e-mail só é pedido para pagar por Pix. Ao usar o aplicativo, você concorda com os termos descritos abaixo.
       </p>
 
       <h2>1. O que é o Onda Music</h2>
@@ -104,6 +104,11 @@
       </ul>
 
       <h2>2. Modelo de assinatura — transparência</h2>
+      <ul>
+        <li><strong>Teste grátis:</strong> 5 dias para o primeiro uso, um por aparelho, sem pedir cartão.</li>
+        <li><strong>Mensal:</strong> R$ 10,00 por 30 dias de acesso, por Pix ou com um código de ativação.</li>
+        <li><strong>Sem renovação automática:</strong> nada é cobrado sozinho. Recarregando antes do fim, os dias somam.</li>
+      </ul>
       <div class="callout">
         <p style="margin-top:0;">
           <strong>A cobrança é pela interface, não pelo conteúdo.</strong> Uma eventual assinatura refere-se
@@ -126,34 +131,26 @@
         </p>
       </div>
 
-      <h2>3. Informações que NÃO coletamos</h2>
-      <p>O Onda Music <strong>não coleta dados pessoais</strong>. Especificamente, o aplicativo:</p>
+      <h2>3. O que o aplicativo não faz</h2>
       <ul>
-        <li>Não pede <strong>cadastro nem login</strong> com nome, e-mail ou telefone;</li>
         <li>Não acessa sua <strong>localização (GPS)</strong>, agenda de contatos, mensagens, fotos ou microfone;</li>
-        <li>Não <strong>rastreia</strong> seu histórico de audição ou navegação para fins de publicidade ou perfil;</li>
-        <li>Não exibe <strong>anúncios</strong> e não integra SDKs de publicidade ou de rastreamento de comportamento;</li>
-        <li>Não vende, aluga ou compartilha qualquer informação sua com terceiros para fins comerciais.</li>
+        <li>Não monta um <strong>histórico do que você ouve</strong> em nossos servidores. A exceção são os relatórios de falha (seção 6);</li>
+        <li>Não exibe <strong>anúncios</strong> e não integra SDKs de publicidade;</li>
+        <li>Não pede <strong>CPF, senha de banco ou dados de cartão</strong>;</li>
+        <li>Não vende nem aluga suas informações. Elas só passam pelos serviços listados na seção 6, para o aplicativo funcionar.</li>
       </ul>
-      <h3>Por que não coletamos dados pessoais?</h3>
-      <p>
-        Porque o aplicativo não precisa disso para cumprir sua função. O Onda Music foi construído para operar
-        <strong>no seu próprio aparelho</strong>: suas músicas, playlists e preferências ficam guardadas localmente.
-        Menos coleta significa menos risco para você e uma relação mais transparente conosco.
-      </p>
 
-      <h2>4. Informações armazenadas localmente no seu aparelho</h2>
-      <p>
-        Para funcionar, o aplicativo guarda alguns dados <strong>somente no seu dispositivo</strong>, em área
-        privada do app. Esses dados <strong>não são enviados para nós nem para a internet</strong>:
-      </p>
+      <h2>4. Informações armazenadas no seu aparelho</h2>
+      <p>O aplicativo guarda na área privada dele, no seu dispositivo:</p>
       <ul>
         <li>Conteúdo em cache offline para reprodução sem internet (áudio e capas);</li>
         <li>Playlists criadas, músicas curtidas e playlists salvas;</li>
-        <li>Prévia da tela inicial (cache) para abrir o app mesmo sem internet;</li>
-        <li>Preferências como o tema (claro/escuro/AMOLED) e o estado da última reprodução.</li>
+        <li>Prévia da tela inicial e letras já abertas, para carregar mais rápido;</li>
+        <li>Preferências, como tema e equalizador, e o estado da última reprodução;</li>
+        <li>O último e-mail usado para pagar por Pix.</li>
       </ul>
-      <p>Ao <strong>desinstalar</strong> o aplicativo, esses dados locais são removidos do dispositivo.</p>
+      <p>Ao <strong>desinstalar</strong> o aplicativo, esses dados são removidos do dispositivo. As listas só saem do
+        aparelho se você entrar com a conta Google (seção 6).</p>
 
       <h2>5. Destaque: a função "Ouvir Offline" é privada</h2>
       <div class="callout">
@@ -166,26 +163,32 @@
         </p>
       </div>
 
-      <h2>6. Sistema de assinatura e teste grátis (identificador técnico)</h2>
-      <p>
-        Para validar a assinatura e o teste grátis, o aplicativo utiliza o <strong>Firebase</strong> (serviço do
-        Google) com <strong>autenticação anônima</strong> — ou seja, <strong>sem login e sem dados pessoais</strong>.
-        Para esse fim específico, tratamos:
-      </p>
+      <h2>6. Informações enviadas pela internet</h2>
+      <h3>Acesso e teste grátis (Firebase, do Google)</h3>
+      <p>Para validar o acesso, evitar fraude e devolver seus dias quando você reinstala o app, guardamos:</p>
       <ul>
-        <li>Um <strong>identificador técnico do dispositivo</strong> (Android ID) e um identificador anônimo gerado
-          pelo Firebase;</li>
-        <li>A <strong>data e hora da ativação</strong> (horário do servidor), usada apenas para calcular a validade
-          da assinatura;</li>
-        <li>O <strong>código de ativação</strong> que você inserir, para validá-lo.</li>
+        <li>Um <strong>identificador do aparelho</strong> (Android ID), um identificador anônimo do Firebase e o <strong>modelo</strong> do celular;</li>
+        <li>Os códigos e recargas usados, com <strong>data e hora</strong>;</li>
+        <li>O <strong>nome ou apelido</strong> que você digita na primeira ativação;</li>
+        <li>A <strong>última vez em que o app foi usado</strong>, se estava aberto ou tocando, e a versão instalada. Esse registro não diz qual música.</li>
       </ul>
-      <p>
-        Esses dados servem <strong>exclusivamente</strong> para: validar o código, controlar o teste grátis
-        (um por aparelho), vincular a assinatura ao seu dispositivo e permitir <strong>restaurar a assinatura
-        caso você reinstale</strong> o app. O identificador do dispositivo <strong>não revela sua identidade
-        pessoal</strong> (não é nome, e-mail ou telefone) — ele é usado apenas para o funcionamento da licença e
-        para evitar fraude (reutilização indevida de códigos e testes).
-      </p>
+      <h3>Conta Google (opcional)</h3>
+      <p>Se você entrar com a conta Google, recebemos seu nome, e-mail e foto, e guardamos suas curtidas, playlists,
+        a lista do que você baixou e os aparelhos conectados. Serve para tudo voltar se você trocar de celular.</p>
+      <h3>Pagamento por Pix (Mercado Pago)</h3>
+      <p>O pagamento é processado pelo <strong>Mercado Pago</strong>, que exige um <strong>e-mail</strong>. Usamos o da
+        sua conta Google ou o que você digitar. O pedido passa pelo nosso servidor, hospedado na Cloudflare, que não
+        guarda esse e-mail; ele guarda no Firebase o número do pedido e o identificador do aparelho, para liberar os dias. O
+        tratamento feito pelo Mercado Pago segue a política de privacidade dele.</p>
+      <h3>Avaliação do app (opcional)</h3>
+      <p>Se você avaliar o app, guardamos a nota, o comentário e a versão. Só nós vemos.</p>
+      <h3>Relatórios de falha</h3>
+      <p>Quando o app falha, o Firebase Crashlytics recebe detalhes técnicos do erro e do aparelho, as últimas telas abertas e
+        o nome das últimas músicas tocadas, para podermos entender e corrigir o problema.</p>
+      <h3>Conteúdo e letras</h3>
+      <p>Buscas e reproduções são pedidas direto do seu aparelho ao <strong>YouTube</strong>. Para achar a letra, o
+        título, o artista e a duração da música são enviados ao serviço <strong>LRCLIB</strong>. Como em qualquer acesso à
+        internet, esses serviços recebem o endereço IP do seu aparelho.</p>
 
       <h2>7. Permissões do aplicativo e por que são usadas</h2>
       <ul class="perm">
@@ -193,7 +196,8 @@
         <li><b>Notificações</b><span>Exibir os controles do player (tocar, pausar, avançar) e avisos do aplicativo.</span></li>
         <li><b>Serviço em primeiro plano (reprodução de mídia e sincronização)</b><span>Manter a música tocando em segundo plano e gerenciar o cache offline.</span></li>
         <li><b>Manter o aparelho ativo (Wake Lock)</b><span>Evitar que o sistema interrompa uma reprodução ou o cache offline em andamento.</span></li>
-        <li><b>Iniciar ao ligar o aparelho</b><span>Permitir retomar a última reprodução após o dispositivo reiniciar (recurso de conveniência).</span></li>
+        <li><b>Alarmes e iniciar ao ligar o aparelho</b><span>Fazer o despertador tocar na hora marcada, mesmo depois de reiniciar o celular. Só com o despertador ligado.</span></li>
+        <li><b>Bluetooth (Android 11 ou mais antigo)</b><span>Mostrar o fone ou a caixa de som conectada.</span></li>
         <li><b>Ignorar otimização de bateria</b><span>Impedir que o sistema encerre o player durante a reprodução em segundo plano.</span></li>
         <li><b>Instalar pacotes</b><span>Como o aplicativo é distribuído fora da loja, ele baixa a atualização e abre o instalador — a instalação só ocorre com a sua confirmação.</span></li>
       </ul>
@@ -201,9 +205,9 @@
       <h2>8. Segurança das informações</h2>
       <p>
         Os dados locais ficam no <strong>armazenamento privado do aplicativo</strong> no seu dispositivo. A
-        comunicação com o Firebase é feita por <strong>conexões seguras (HTTPS)</strong>. Ainda assim, nenhum
+        comunicação com os nossos serviços é feita por <strong>conexões seguras (HTTPS)</strong>. Ainda assim, nenhum
         método de transmissão ou armazenamento é 100% infalível; adotamos medidas razoáveis para proteger as
-        poucas informações técnicas que tratamos.
+        informações que tratamos.
       </p>
 
       <h2>9. Privacidade de crianças</h2>
@@ -216,8 +220,8 @@
       <ul>
         <li><strong>Dados locais:</strong> desinstalar o aplicativo remove todos os dados guardados no seu aparelho
           (cache offline, playlists, preferências).</li>
-        <li><strong>Dados da licença:</strong> o identificador técnico associado à sua assinatura/teste pode ser
-          consultado ou removido mediante solicitação pelo e-mail de contato abaixo.</li>
+        <li><strong>Dados enviados:</strong> você pode pedir para ver, corrigir ou apagar o que guardamos (acesso, conta
+          Google, avaliação) pelo e-mail de contato abaixo. Apagar os dados de acesso encerra os dias que ainda restarem.</li>
       </ul>
 
       <h2>11. Direitos autorais</h2>
